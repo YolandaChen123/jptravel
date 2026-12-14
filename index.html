@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>關西神戶五天四夜旅遊攻略｜2027/01/25 - 01/29</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --primary: #1b4965;
+      --accent: #2a9d8f;
+      --warm: #e76f51;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary) 0%, #2c7a7b 100%);
+      color: #fff;
+      padding: 28px 18px 24px;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 18px;
+    }
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 1.6rem;
+      letter-spacing: 0.5px;
+    }
+    .meta-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+      font-size: 0.86rem;
+    }
+    .badge {
+      background: rgba(255, 255, 255, 0.16);
+      padding: 4px 11px;
+      border-radius: 999px;
+    }
+    .stay-bar {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+    }
+    .stay-info strong {
+      color: var(--primary);
+      display: block;
+      font-size: 0.98rem;
+    }
+    .stay-info span {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .action-btn {
+      border: 1px solid var(--primary);
+      background: #fff;
+      color: var(--primary);
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .action-btn.primary {
+      background: var(--primary);
+      color: #fff;
+    }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .tab-btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 9px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: all 0.15s ease;
+    }
+    .tab-btn:hover {
+      border-color: var(--primary);
+    }
+    .tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    .tab-btn.check-tab.active {
+      background: var(--warm);
+      border-color: var(--warm);
+    }
+    .panel { display: none; }
+    .panel.active { display: block; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    }
+    h2 {
+      margin: 0 0 12px;
+      color: var(--primary);
+      font-size: 1.24rem;
+      border-bottom: 2px solid #eef2f6;
+      padding-bottom: 8px;
+    }
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 1.02rem;
+      color: var(--accent);
+    }
+    ul {
+      padding-left: 20px;
+      margin: 6px 0;
+    }
+    li { margin-bottom: 7px; }
+    .weather-box {
+      background: linear-gradient(to right, #eef7fb, #f6fbfa);
+      border: 1px solid #cde3ee;
+      border-left: 4px solid var(--primary);
+      border-radius: 10px;
+      padding: 12px 15px;
+      margin-bottom: 16px;
+      font-size: 0.92rem;
+    }
+    .weather-box strong {
+      color: var(--primary);
+      display: block;
+      margin-bottom: 4px;
+    }
+    .tip-box {
+      background: #fffbeb;
+      border-left: 4px solid #f59e0b;
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 0.91rem;
+      margin-top: 14px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 0.92rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 9px 10px;
+      text-align: center;
+    }
+    th {
+      background: #eef4f8;
+      color: var(--primary);
+    }
+    .progress-wrap {
+      background: #e5e7eb;
+      border-radius: 999px;
+      height: 12px;
+      overflow: hidden;
+      margin: 10px 0 6px;
+    }
+    .progress-bar {
+      background: var(--accent);
+      height: 100%;
+      width: 0%;
+      transition: width 0.25s ease;
+    }
+    .checklist-group {
+      margin-top: 16px;
+    }
+    .checklist-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 9px 6px;
+      border-bottom: 1px solid #f3f4f6;
+      cursor: pointer;
+    }
+    .checklist-item input {
+      margin-top: 4px;
+      width: 17px;
+      height: 17px;
+      accent-color: var(--accent);
+    }
+    .checklist-item.done span {
+      text-decoration: line-through;
+      color: var(--muted);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.84rem;
+      padding: 20px 10px 36px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container" style="padding:0;">
+      <h1>關西神戶五天四夜旅遊攻略</h1>
+      <div class="meta-badges">
+        <span class="badge">📅 2027/01/25（一）～ 01/29（五）</span>
+        <span class="badge">👨‍👩‍👧‍👦 2 大 4 國高中生（共 6 人）</span>
+        <span class="badge">✈️ 亞洲航空 AK170 / AK171</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <!-- 住宿資訊與快速功能列 -->
+    <div class="stay-bar">
+      <div class="stay-info">
+        <strong>🏠 住宿基地：神戶中央區中山手通民宿（ロータリーマンション中山手 402号室）</strong>
+        <span>2-chōme-3-19 Nakayamate-dōri, Chuo Ward, Kobe, Hyogo 650-0004</span>
+      </div>
+      <div class="btn-group">
+        <button class="action-btn" onclick="copyAddress()">📋 複製日文地址</button>
+        <a class="action-btn primary" href="https://www.airbnb.com.tw/rooms/50647508" target="_blank" rel="noopener noreferrer">開啟 Airbnb 房源</a>
+      </div>
+    </div>
+
+    <!-- 分頁導覽 -->
+    <nav class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="day1">Day 1｜抵達神戶</button>
+      <button class="tab-btn" data-tab="day2">Day 2｜六甲山雙板</button>
+      <button class="tab-btn" data-tab="day3">Day 3｜有馬溫泉＋Outlet</button>
+      <button class="tab-btn" data-tab="day4">Day 4｜淡路島</button>
+      <button class="tab-btn" data-tab="day5">Day 5｜返台＋巴士時刻</button>
+      <button class="tab-btn check-tab" data-tab="checklist">✅ 出國前檢查清單</button>
+    </nav>
+
+    <!-- Day 1 -->
+    <section id="day1" class="panel active card">
+      <h2>第一天（1/25 週一）：關西機場 → 神戶住宿 → 北野黃昏與晚餐</h2>
+      <div class="weather-box">
+        <strong>🌤️ 1月下旬氣候基準與穿搭（神戶市區）：約 2°C ～ 9°C（乾冷微風，約 17:15 日落）</strong>
+        建議採洋蔥式穿法：發熱衣＋針織衫／刷毛上衣＋防風大衣或羽絨外套，傍晚海風較涼可備圍巾。
+      </div>
+      <h3>1. 機場至民宿交通（6 人＋行李）</h3>
+      <ul>
+        <li><strong>去程航班</strong>：AK170 高雄國際機場 09:00 起飛 → 關西國際機場 T1 13:10 抵達。</li>
+        <li><strong>包車優先建議</strong>：6 人加上每人一件大行李，建議預訂 <strong>10 人座以上箱型車或小巴</strong>直達民宿門口，免去推行李走中山手通上坡路段。</li>
+        <li><strong>利木津巴士方案</strong>：大人單程 <strong>2,400 日圓</strong>、兒童 <strong>1,200 日圓</strong>（2026/12/1 調價後標準），至神戶三宮約 65～75 分鐘，抵達三宮後建議分乘 2 台計程車上民宿。</li>
+      </ul>
+      <h3>2. 下午散步與晚餐建議</h3>
+      <ul>
+        <li><strong>16:00～17:30｜北野異人館街區黃昏散步</strong>：從民宿步行幾分鐘即達北野坂歐風街區，適合全家人拍照散步。</li>
+        <li><strong>17:30～19:00｜三宮中心街補給 ＆ 冬季「神戶光之祭典」</strong>：逛藥妝店、超商購買隔天滑雪要用的暖暖包與補給品；順路散步至東遊園地、舊外國人居留地欣賞神戶光之祭典冬季燈飾。</li>
+        <li><strong>晚餐推薦（建議提前訂 6 人位）</strong>：神戶牛燒肉（如神戶BEEF燒肉加虎、板前燒肉一牛三宮店）、神戶牛鐵板燒（MISONO 本店、彩 DINING），或高 CP 值老牌洋食「歐風料理 MON」。</li>
+      </ul>
+    </section>
+
+    <!-- Day 2 -->
+    <section id="day2" class="panel card">
+      <h2>第二天（1/26 週二）：六甲山滑雪場雙板（Ski）體驗日</h2>
+      <div class="weather-box">
+        <strong>❄️ 1月下旬氣候基準與穿搭（六甲山上）：約 -3°C ～ 3°C（體感寒冷、雪地反光強）</strong>
+        務必穿著防水雪衣褲（可現場租借）、防水防風手套、毛帽／護耳、厚長襪與太陽眼鏡或雪鏡，切勿穿牛仔褲或一般棉質手套。
+      </div>
+      <h3>1. 交通與 6 人搭車安排</h3>
+      <ul>
+        <li><strong>計程車／包車提醒</strong>：一般計程車最多乘載 4～5 人，6 人需分乘兩台計程車上山（山路車資較高），或直接預約當日包車往返最省力。</li>
+        <li>建議 <strong>07:45～08:00</strong> 從神戶市區出發，約 09:00 抵達滑雪場避開租借人潮。</li>
+      </ul>
+      <h3>2. 雙板課程與當日時間軸</h3>
+      <ul>
+        <li><strong>09:00～10:00</strong>：購票、租借雙板雪具與雪衣（租借需另付押金，退還時退回；<strong>四位國高中生在人工售票窗口出示學生證通常可享入園優惠</strong>）。</li>
+        <li><strong>10:00～12:00｜雙板入門課程</strong>：提前於官網預約雙板教練課，學習穿脫雪板、安全跌倒起身、犁式煞車與基礎轉彎。</li>
+        <li><strong>12:00～13:00</strong>：滑雪場餐廳午餐與暖身休息。</li>
+        <li><strong>13:00～15:30</strong>：緩坡自由滑行練習，或到雪盆戲雪區拍照玩雪，約 16:00 歸還裝備下山。</li>
+      </ul>
+    </section>
+
+    <!-- Day 3 -->
+    <section id="day3" class="panel card">
+      <h2>第三天（1/27 週三）：08:00 租車 → 有馬溫泉 → Outlet → 回民宿</h2>
+      <div class="weather-box">
+        <strong>♨️ 1月下旬氣候基準與穿搭（有馬山區與三田）：約 0°C ～ 7°C（早晚偏冷、室內暖氣強）</strong>
+        建議好穿脫的保暖外套＋前開襟或套頭衣物，方便泡湯與在 Outlet 試穿衣服。
+      </div>
+      <h3>1. 08:00 租車與有馬溫泉停車策略</h3>
+      <ul>
+        <li><strong>車型選擇</strong>：6 人同行建議租用 <strong>7～8 人座 MPV 或休旅車</strong>，並確認冬季輪胎配備。</li>
+        <li><strong>好停車、避開狹窄山路</strong>：有馬溫泉老街巷弄狹窄，建議直接導航至溫泉街外圍的大型停車場（如<strong>有馬里駐車場</strong>、<strong>有馬温泉駐車場</strong>或 <strong>Times 有馬温泉第5</strong>），停妥後步行逛老街、吃碳酸煎餅並泡金湯／銀湯。</li>
+      </ul>
+      <h3>2. 午後順遊神戶三田 Premium Outlets</h3>
+      <ul>
+        <li>泡完湯後自駕前往<strong>神戶三田 Premium Outlets</strong>（車程約 25 分鐘，營業時間通常為 10:00～20:00），設有免費大型停車場，非常適合國高中生採買運動鞋與服飾，傍晚再開車回神戶民宿。</li>
+      </ul>
+    </section>
+
+    <!-- Day 4 -->
+    <section id="day4" class="panel card">
+      <h2>第四天（1/28 週四）：淡路島一日遊（二次元之森）</h2>
+      <div class="weather-box">
+        <strong>🌬️ 1月下旬氣候基準與穿搭（淡路島海風區）：約 2°C ～ 8°C（海峽與山丘陣風強）</strong>
+        淡路島冬季海風明顯，體感溫度比市區低 2～3 度，務必帶防風連帽外套、手套與暖暖包。
+      </div>
+      <h3>行程與動線建議</h3>
+      <ul>
+        <li><strong>上午～下午｜兵庫縣立淡路島公園「二次元之森」</strong>：園區佔地廣大，建議行前與四位國高中生討論挑選 <strong>1～2 個最想玩的主題</strong>深度體驗（如《火影忍者》忍里任務、《勇者鬥惡龍》冒險或《哥吉拉》滑索），避免體力透支。</li>
+        <li><strong>傍晚順遊</strong>：結束後可前往鄰近的<strong>淡路交流道休息站（淡路ハイウェイオアシス）</strong>用餐、採買淡路島洋蔥點心，或至<strong>道の駅あわじ</strong>近距離欣賞明石海峽大橋夜景後返回神戶。</li>
+      </ul>
+    </section>
+
+    <!-- Day 5 -->
+    <section id="day5" class="panel card">
+      <h2>第五天（1/29 週五）：神戶 → 關西機場返台</h2>
+      <div class="weather-box">
+        <strong>🧳 1月下旬氣候基準與穿搭（返程移動日）：約 2°C ～ 9°C（機艙與機場室內偏暖）</strong>
+        採洋蔥式穿搭，方便在機場與機上脫下厚外套收納。
+      </div>
+      <h3>返程時間與利木津巴士時刻表（神戶三宮 → 關西機場）</h3>
+      <ul>
+        <li><strong>返程航班</strong>：AK171 關西機場 T1 <strong>14:10 起飛</strong> → 高雄國際機場 16:30 抵達。</li>
+        <li>國際線建議提前 2.5～3 小時抵達辦理報到與托運，建議<strong>最晚 10:20～10:50 前自三宮搭上巴士</strong>（若預約大型包車，可抓約 10:30～11:00 從民宿出發）。</li>
+        <li><strong>票價參考</strong>：大人單程 2,400 日圓、兒童 1,200 日圓（至 T1 約 65 分鐘、至 T2 約 76 分鐘）。</li>
+      </ul>
+      <table>
+        <thead>
+          <tr>
+            <th>三宮發車時間</th>
+            <th>抵達關西機場 T1</th>
+            <th>抵達關西機場 T2</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>08:20</td><td>09:25</td><td>09:36</td></tr>
+          <tr><td>08:40</td><td>09:55</td><td>10:06</td></tr>
+          <tr><td>09:00</td><td>10:05</td><td>10:16</td></tr>
+          <tr><td>09:20</td><td>10:25</td><td>10:36</td></tr>
+          <tr><td>09:40</td><td>10:55</td><td>11:06</td></tr>
+          <tr><td>10:00</td><td>11:05</td><td>11:16</td></tr>
+          <tr><td>10:20</td><td>11:25</td><td>11:36</td></tr>
+          <tr><td>10:40</td><td>11:45</td><td>11:56</td></tr>
+          <tr><td>11:00</td><td>12:05</td><td>12:16</td></tr>
+        </tbody>
+      </table>
+      <div class="tip-box">※ 實際發車時刻以關西空港交通、阪急觀光巴士、阪神巴士最新公告為準。</div>
+    </section>
+
+    <!-- 出國前檢查清單 -->
+    <section id="checklist" class="panel card">
+      <h2>✅ 出國前檢查清單（2 大 4 國高中生）</h2>
+      <p style="margin:0;font-size:0.92rem;color:var(--muted);">勾選進度會自動儲存在您的瀏覽器中（完成度：<strong id="progress-text">0%</strong>）</p>
+      <div class="progress-wrap">
+        <div class="progress-bar" id="progress-bar"></div>
+      </div>
+
+      <div class="checklist-group">
+        <h3>1. 證件與入境資料（全體 6 人）</h3>
+        <label class="checklist-item"><input type="checkbox" data-key="c1" /><span><strong>護照正本</strong>：確認 6 人護照效期皆超過返國日（2027/01/29）<strong>6 個月以上</strong>（即效期需在 2027/07/29 之後）</span></label>
+        <label class="checklist-item"><input type="checkbox" data-key="c2" /><span><strong>Visit Japan Web</strong>：出發前 1～2 週線上填寫全體成員入境審查與海關申報並截圖 QR Code</span></label>
+        <label class="checklist-item"><input type="checkbox" data-key="c3" /><span><strong>國高中生學生證</strong>：4 位學生隨身攜帶實體學生證（六甲山滑雪場現場購票享學生優惠）</span></label>
+        <label class="checklist-item"><input type="checkbox" data-key="c4" /><span><strong>台灣駕照正本＋日文譯本</strong>：Day 3 自駕駕駛人務必同時攜帶（僅帶國際駕照無法在日本租車）</span></label>
+      </div>
+
+      <div class="checklist-group">
+        <h3>2. 機票與行李重量購買（亞洲航空 AK170 / AK171）</h3>
+        <label class="checklist-item"><input type="checkbox" data-key="c5" /><span><strong>去程托運行李重量購買</strong>：確認 6 人各自加購的托運行李公斤數（廉航現場超重費極高，出發前於 App 加購最划算）</span></label>
+        <label class="checklist-item"><input type="checkbox" data-key="c6" /><span><strong>回程托運行李加購（含 Outlet 戰利品額度）</strong>：Day 3 會逛 Outlet，建議回程多加買 1～2 件額度或提高公斤數</span></label>
+        <label class="checklist-item"><input type="checkbox" data-key="c7" /><span><strong>隨身手提行李規範</strong>：確認每人隨身包包＋登機箱總重不超過 7 公斤，行動電源與鋰電池僅能手提不可托運</span></label>
+      </div>
+
+      <div class="checklist-group">
+        <h3>3. 交通、課程與票券預訂</h3>
+        <label class="checklist-item"><input type="checkbox" data-key="c8" /><span><strong>機場接送／包車確認</strong>：確認 Day 1 與 Day 5 的 10 人座包車或巴士＋計程車銜接方案</span></label>
+        <label class="checklist-item"><input type="checkbox" data-key="c9" /><span><strong>六甲山滑雪場預約</strong>：預約 Day 2 雙板（Ski）教練課程、雪具與雪衣租借，並備妥租借押金日圓現金</span></label>
+        <label class="checklist-item"><input type="checkbox" data-key="c10" /><span><strong>Day 3 租車預訂</strong>：確認 08:00 取車之 7～8 人座車型、雪胎（スタッドレスタイヤ）與 ETC 卡</span></label>
+        <label class="checklist-item"><input type="checkbox" data-key="c11" /><span><strong>Day 4 二次元之森門票</strong>：依 4 位青少年想玩的設施提前購買指定時段入場券</span></label>
+      </div>
+
+      <div class="checklist-group">
+        <h3>4. 冬季保暖與電子用品</h3>
+        <label class="checklist-item"><input type="checkbox" data-key="c12" /><span><strong>滑雪與防風配件</strong>：防水手套、毛帽、脖圍、厚長襪、防曬乳與太陽眼鏡／雪鏡</span></label>
+        <label class="checklist-item"><input type="checkbox" data-key="c13" /><span><strong>通訊與金融</strong>：日本漫遊／eSIM 開通、日圓現鈔、海外高回饋信用卡（開通海外刷卡與 PIN 碼）</span></label>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    關西神戶五天四夜旅遊攻略｜祝全家人旅途平安愉快！
+  </footer>
+
+  <script>
+    // 分頁切換
+    const tabButtons = document.querySelectorAll('.tab-btn');
+    const panels = document.querySelectorAll('.panel');
+    tabButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabButtons.forEach(b => b.classList.remove('active'));
+        panels.forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById(btn.dataset.tab).classList.add('active');
+      });
+    });
+
+    // 一鍵複製日文地址
+    function copyAddress() {
+      const addr = '〒
